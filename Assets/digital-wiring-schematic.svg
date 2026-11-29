@@ -1,0 +1,341 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1100" width="1600" height="1100" font-family="'Segoe UI', Inter, Arial, sans-serif">
+  <defs>
+    <!-- Subtle Engineering Blueprint Grid Pattern -->
+    <pattern id="minorGrid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#e2e8f0" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="majorGrid" width="125" height="125" patternUnits="userSpaceOnUse">
+      <rect width="125" height="125" fill="url(#minorGrid)"/>
+      <path d="M 125 0 L 0 0 0 125" fill="none" stroke="#cbd5e1" stroke-width="1.2"/>
+    </pattern>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Drawing Sheet Background -->
+  <rect width="1600" height="1100" fill="#f8fafc"/>
+  <rect x="28" y="28" width="1544" height="1044" fill="url(#majorGrid)" stroke="#0f172a" stroke-width="3"/>
+  <rect x="36" y="36" width="1528" height="1028" fill="none" stroke="#334155" stroke-width="1"/>
+
+  <!-- Top Drawing Banner -->
+  <rect x="36" y="36" width="1528" height="46" fill="#0f172a"/>
+  <text x="60" y="65" fill="#f8fafc" font-size="18" font-weight="700" letter-spacing="1.2">INFRAPLUG SWITCH — ELECTRICAL &amp; ELECTRONIC WIRING SCHEMATIC</text>
+  <text x="1540" y="65" fill="#94a3b8" font-size="13.5" font-weight="600" text-anchor="end" letter-spacing="0.8">LUKISAN SKEMATIK PENDAWAIAN LITAR ELEKTRONIK &amp; ELEKTRIK</text>
+
+  <!-- ======================================================================= -->
+  <!-- 1. 13A 3-PIN FUSED MAINS PLUG (BS 1363 REAR TERMINAL VIEW)              -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cardShadow)">
+    <path d="M 195 102 L 325 102 Q 368 102 374 148 L 380 238 Q 380 278 335 284 L 185 284 Q 140 278 146 238 L 152 148 Q 158 102 195 102 Z" fill="#ffffff" stroke="#1e293b" stroke-width="2.6"/>
+    <path d="M 162 246 Q 260 264 358 246" fill="none" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <rect x="222" y="256" width="76" height="18" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.4"/>
+    <circle cx="234" cy="265" r="3.5" fill="#64748b"/>
+    <circle cx="286" cy="265" r="3.5" fill="#64748b"/>
+  </g>
+  <text x="260" y="92" fill="#0f172a" font-size="13" font-weight="800" text-anchor="middle">13A 3-PIN PLUG (BS 1363)</text>
+
+  <!-- Earth Terminal (E) Top Center -->
+  <rect x="247" y="118" width="26" height="24" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <circle cx="260" cy="130" r="5.5" fill="#16a34a"/>
+  <text x="282" y="135" fill="#15803d" font-size="14" font-weight="800">E ⏚</text>
+
+  <!-- Neutral Terminal (N) Left -->
+  <rect x="182" y="186" width="26" height="24" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="195" cy="198" r="5.5" fill="#0f172a"/>
+  <text x="195" y="179" fill="#0f172a" font-size="14" font-weight="800" text-anchor="middle">N</text>
+
+  <!-- BS 1362 13A Fuse + Live Terminal (L) Right -->
+  <rect x="312" y="134" width="24" height="48" rx="3" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <rect x="312" y="134" width="24" height="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <rect x="312" y="173" width="24" height="9" fill="#cbd5e1" stroke="#475569" stroke-width="1.2"/>
+  <text x="324" y="162" fill="#92400e" font-size="9.5" font-weight="800" text-anchor="middle">13A</text>
+  <text x="352" y="162" fill="#b45309" font-size="10.5" font-weight="700">FUSE</text>
+
+  <rect x="311" y="192" width="26" height="24" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="324" cy="204" r="5.5" fill="#dc2626"/>
+  <text x="298" y="209" fill="#b91c1c" font-size="14" font-weight="800">L</text>
+
+  <!-- ======================================================================= -->
+  <!-- 2. 4-GANG (3" x 12") SURFACE SWITCH BOX ENCLOSURE                       -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="190" y="330" width="1312" height="510" rx="10" fill="#ffffff" stroke="#0f172a" stroke-width="2.8"/>
+  </g>
+  <!-- 4 Equal Gang Bays: Bay1(190..518), Bay2(518..846), Bay3(846..1174), Bay4(1174..1502) -->
+  <line x1="518" y1="330" x2="518" y2="840" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="846" y1="330" x2="846" y2="840" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+  <line x1="1174" y1="330" x2="1174" y2="840" stroke="#334155" stroke-width="2" stroke-dasharray="8 5"/>
+
+  <!-- Bay Header Labels -->
+  <text x="354" y="318" fill="#1e293b" font-size="12.5" font-weight="800" text-anchor="middle">BAY 1: DIRECT AC SOCKET OUTLET</text>
+  <text x="682" y="318" fill="#0369a1" font-size="12.5" font-weight="800" text-anchor="middle">BAY 2: CONTROL CORE (UNDER BLANK PLATE)</text>
+  <text x="1010" y="318" fill="#1e293b" font-size="12.5" font-weight="800" text-anchor="middle">BAY 3: CONTROLLED SOCKET 1 (CH1)</text>
+  <text x="1338" y="318" fill="#1e293b" font-size="12.5" font-weight="800" text-anchor="middle">BAY 4: CONTROLLED SOCKET 2 (CH2)</text>
+
+  <!-- Reusable Rear BS 1363 Socket Backplate Macro Drawn cleanly in Bays 1, 3, 4 -->
+  <!-- BAY 1 SOCKET (Center X = 354) -->
+  <g transform="translate(234, 465)">
+    <path d="M 35 20 L 205 20 L 205 95 L 222 115 L 205 155 L 185 188 L 65 188 L 42 152 L 18 112 L 18 55 L 35 55 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+    <text x="120" y="45" fill="#334155" font-size="12" font-weight="800" text-anchor="middle">13A SOCKET (REAR)</text>
+    <text x="120" y="61" fill="#64748b" font-size="10" font-weight="600" text-anchor="middle">Direct Unswitched Mains</text>
+    <!-- L Terminal (local 66, 125 -> world 300, 590) -->
+    <rect x="50" y="108" width="32" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="66" cy="125" r="6" fill="#dc2626"/>
+    <text x="66" y="101" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">L</text>
+    <!-- E Terminal (local 120, 92 -> world 354, 557) -->
+    <rect x="104" y="75" width="32" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <circle cx="120" cy="92" r="6" fill="#16a34a"/>
+    <text x="120" y="124" fill="#15803d" font-size="13" font-weight="800" text-anchor="middle">E ⏚</text>
+    <!-- N Terminal (local 174, 125 -> world 408, 590) -->
+    <rect x="158" y="108" width="32" height="34" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="174" cy="125" r="6" fill="#0f172a"/>
+    <text x="174" y="101" fill="#0f172a" font-size="13.5" font-weight="800" text-anchor="middle">N</text>
+  </g>
+
+  <!-- BAY 3 SOCKET 1 (Center X = 1010) -->
+  <g transform="translate(890, 465)">
+    <path d="M 35 20 L 205 20 L 205 95 L 222 115 L 205 155 L 185 188 L 65 188 L 42 152 L 18 112 L 18 55 L 35 55 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+    <text x="120" y="45" fill="#0f172a" font-size="12" font-weight="800" text-anchor="middle">SOCKET 1 (REAR)</text>
+    <text x="120" y="61" fill="#0284c7" font-size="10" font-weight="700" text-anchor="middle">Switched by Relay CH1 (D7)</text>
+    <!-- L Terminal (world 956, 590) -->
+    <rect x="50" y="108" width="32" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="66" cy="125" r="6" fill="#dc2626"/>
+    <text x="66" y="101" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">L</text>
+    <!-- E Terminal (world 1010, 557) -->
+    <rect x="104" y="75" width="32" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <circle cx="120" cy="92" r="6" fill="#16a34a"/>
+    <text x="120" y="124" fill="#15803d" font-size="13" font-weight="800" text-anchor="middle">E ⏚</text>
+    <!-- N Terminal (world 1064, 590) -->
+    <rect x="158" y="108" width="32" height="34" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="174" cy="125" r="6" fill="#0f172a"/>
+    <text x="174" y="101" fill="#0f172a" font-size="13.5" font-weight="800" text-anchor="middle">N</text>
+  </g>
+
+  <!-- BAY 4 SOCKET 2 (Center X = 1338) -->
+  <g transform="translate(1218, 465)">
+    <path d="M 35 20 L 205 20 L 205 95 L 222 115 L 205 155 L 185 188 L 65 188 L 42 152 L 18 112 L 18 55 L 35 55 Z" fill="#f8fafc" stroke="#334155" stroke-width="2.2"/>
+    <text x="120" y="45" fill="#0f172a" font-size="12" font-weight="800" text-anchor="middle">SOCKET 2 (REAR)</text>
+    <text x="120" y="61" fill="#059669" font-size="10" font-weight="700" text-anchor="middle">Switched by Relay CH2 (D6)</text>
+    <!-- L Terminal (world 1284, 590) -->
+    <rect x="50" y="108" width="32" height="34" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="66" cy="125" r="6" fill="#dc2626"/>
+    <text x="66" y="101" fill="#b91c1c" font-size="13.5" font-weight="800" text-anchor="middle">L</text>
+    <!-- E Terminal (world 1338, 557) -->
+    <rect x="104" y="75" width="32" height="34" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+    <circle cx="120" cy="92" r="6" fill="#16a34a"/>
+    <text x="120" y="124" fill="#15803d" font-size="13" font-weight="800" text-anchor="middle">E ⏚</text>
+    <!-- N Terminal (world 1392, 590) -->
+    <rect x="158" y="108" width="32" height="34" rx="4" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+    <circle cx="174" cy="125" r="6" fill="#0f172a"/>
+    <text x="174" y="101" fill="#0f172a" font-size="13.5" font-weight="800" text-anchor="middle">N</text>
+  </g>
+
+  <!-- ======================================================================= -->
+  <!-- 3. BAY 2 TOP: 5V 2-CHANNEL RELAY MODULE (HL-52S V1.0)                   -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="548" y="362" width="264" height="196" rx="8" fill="#18202c" stroke="#0f172a" stroke-width="2.4"/>
+  </g>
+  <text x="670" y="381" fill="#93c5fd" font-size="11" font-weight="800" text-anchor="middle" font-family="Consolas, monospace">HL-52S 5V 2-CH RELAY MODULE</text>
+
+  <!-- JD-VCC 3-Pin Jumper (Top-Left of Relay) -->
+  <rect x="560" y="392" width="16" height="44" rx="2" fill="#0f172a" stroke="#64748b"/>
+  <rect x="558" y="394" width="20" height="26" rx="2" fill="#f59e0b"/>
+  <text x="582" y="404" fill="#fde047" font-size="8.5" font-family="Consolas, monospace">JD-VCC</text>
+  <text x="582" y="417" fill="#fde047" font-size="8.5" font-family="Consolas, monospace">VCC</text>
+  <text x="582" y="431" fill="#94a3b8" font-size="8.5" font-family="Consolas, monospace">GND</text>
+
+  <!-- 2x PC817 Optocouplers -->
+  <rect x="614" y="446" width="24" height="18" rx="2" fill="#090d14" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="614" y="492" width="24" height="18" rx="2" fill="#090d14" stroke="#94a3b8" stroke-width="1.2"/>
+
+  <!-- 4-Pin Control Header (Bottom-Left of Relay: GND, IN1, IN2, VCC) -->
+  <rect x="558" y="468" width="18" height="78" rx="3" fill="#090d14" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="567" cy="480" r="3.8" fill="#eab308"/>
+  <circle cx="567" cy="498" r="3.8" fill="#eab308"/>
+  <circle cx="567" cy="516" r="3.8" fill="#eab308"/>
+  <circle cx="567" cy="534" r="3.8" fill="#eab308"/>
+  <text x="581" y="483" fill="#cbd5e1" font-size="9.5" font-weight="700" font-family="Consolas, monospace">GND</text>
+  <text x="581" y="501" fill="#38bdf8" font-size="9.5" font-weight="700" font-family="Consolas, monospace">IN1</text>
+  <text x="581" y="519" fill="#34d399" font-size="9.5" font-weight="700" font-family="Consolas, monospace">IN2</text>
+  <text x="581" y="537" fill="#f87171" font-size="9.5" font-weight="700" font-family="Consolas, monospace">VCC</text>
+
+  <!-- Songle Blue Relay Cubes -->
+  <rect x="648" y="392" width="108" height="72" rx="5" fill="#1d63dc" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="702" y="422" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">SONGLE CH1</text>
+  <text x="702" y="438" fill="#dbeafe" font-size="9" font-family="Consolas, monospace" text-anchor="middle">SRD-05VDC-SL-C</text>
+  <text x="702" y="452" fill="#bfdbfe" font-size="8.5" text-anchor="middle">10A 250VAC</text>
+
+  <rect x="648" y="474" width="108" height="72" rx="5" fill="#1d63dc" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="702" y="504" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle">SONGLE CH2</text>
+  <text x="702" y="520" fill="#dbeafe" font-size="9" font-family="Consolas, monospace" text-anchor="middle">SRD-05VDC-SL-C</text>
+  <text x="702" y="534" fill="#bfdbfe" font-size="8.5" text-anchor="middle">10A 250VAC</text>
+
+  <!-- Right 6 Screw Terminals: NC1(404), COM1(428), NO1(452) | NC2(486), COM2(510), NO2(534) -->
+  <rect x="764" y="392" width="40" height="72" rx="3" fill="#2563eb" stroke="#bfdbfe" stroke-width="1.3"/>
+  <circle cx="792" cy="404" r="5" fill="#e2e8f0" stroke="#334155"/><text x="783" y="407" fill="#ffffff" font-size="7.5" font-weight="700" text-anchor="end">NC</text>
+  <circle cx="792" cy="428" r="5" fill="#fee2e2" stroke="#dc2626"/><text x="783" y="431" fill="#fde047" font-size="7.5" font-weight="800" text-anchor="end">COM</text>
+  <circle cx="792" cy="452" r="5" fill="#fef3c7" stroke="#d97706"/><text x="783" y="455" fill="#ffffff" font-size="7.5" font-weight="800" text-anchor="end">NO</text>
+
+  <rect x="764" y="474" width="40" height="72" rx="3" fill="#2563eb" stroke="#bfdbfe" stroke-width="1.3"/>
+  <circle cx="792" cy="486" r="5" fill="#e2e8f0" stroke="#334155"/><text x="783" y="489" fill="#ffffff" font-size="7.5" font-weight="700" text-anchor="end">NC</text>
+  <circle cx="792" cy="510" r="5" fill="#fee2e2" stroke="#dc2626"/><text x="783" y="513" fill="#fde047" font-size="7.5" font-weight="800" text-anchor="end">COM</text>
+  <circle cx="792" cy="534" r="5" fill="#fef3c7" stroke="#d97706"/><text x="783" y="537" fill="#ffffff" font-size="7.5" font-weight="800" text-anchor="end">NO</text>
+
+  <!-- ======================================================================= -->
+  <!-- 4. BAY 2 BOTTOM: GREEN FR4 PROTO-PCB + 30-PIN ARDUINO NANO + VS1838B    -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="546" y="602" width="278" height="214" rx="8" fill="#0f6c3f" stroke="#064e3b" stroke-width="2.4"/>
+  </g>
+  <text x="814" y="618" fill="#bbf7d0" font-size="9.5" font-weight="700" font-family="Consolas, monospace" text-anchor="end">GREEN FR4 PROTO-PCB</text>
+
+  <!-- Arduino Nano V3.1 Royal Blue Board (Exact 15x2 Pin Layout: x = 584 + i*14, i=0..14) -->
+  <rect x="568" y="626" width="234" height="96" rx="5" fill="#092f68" stroke="#93c5fd" stroke-width="1.8"/>
+  <!-- Mini-USB Left -->
+  <rect x="554" y="654" width="26" height="40" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.6"/>
+  <text x="567" y="677" fill="#1e293b" font-size="7.5" font-weight="800" text-anchor="middle">USB</text>
+  <!-- Rotated ATmega328P + Reset + LEDs + 2x3 ICSP Right -->
+  <rect x="626" y="658" width="30" height="30" rx="2" transform="rotate(45 641 673)" fill="#1e293b" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="694" y="665" width="16" height="18" rx="2" fill="#f8fafc" stroke="#475569"/>
+  <rect x="774" y="655" width="18" height="36" rx="2" fill="#0f172a" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="738" y="678" fill="#dbeafe" font-size="10" font-weight="800" text-anchor="middle">NANO</text>
+
+  <!-- Top Digital Rail (y=636, x = 584 + i*14): D12,D11,D10,D9,D8,[D7=654],[D6=668],D5,D4,D3,D2,GND,RST,RX0,TX1 -->
+  <g font-family="Consolas, monospace" font-size="7.2" font-weight="700" text-anchor="middle">
+    <circle cx="584" cy="636" r="3" fill="#cbd5e1"/><text x="584" y="649" fill="#cbd5e1">D12</text>
+    <circle cx="598" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="612" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="626" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="640" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="654" cy="636" r="4.2" fill="#38bdf8"/><text x="654" y="650" fill="#7dd3fc" font-size="8.5">D7</text>
+    <circle cx="668" cy="636" r="4.2" fill="#34d399"/><text x="668" y="650" fill="#6ee7b7" font-size="8.5">D6</text>
+    <circle cx="682" cy="636" r="3" fill="#cbd5e1"/><text x="682" y="649" fill="#cbd5e1">D5</text>
+    <circle cx="696" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="710" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="724" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="738" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="752" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="766" cy="636" r="3" fill="#cbd5e1"/>
+    <circle cx="780" cy="636" r="3" fill="#cbd5e1"/><text x="780" y="649" fill="#cbd5e1">TX1</text>
+  </g>
+
+  <!-- Bottom Analog/Power Rail (y=712, x = 584 + i*14): D13,3V3,REF,A0,A1,[A2=654],[A3=668],[A4=682],A5,A6,A7,[5V=738],RST,[GND=766],VIN -->
+  <g font-family="Consolas, monospace" font-size="7.2" font-weight="700" text-anchor="middle">
+    <circle cx="584" cy="712" r="3" fill="#cbd5e1"/><text x="584" y="704" fill="#cbd5e1">D13</text>
+    <circle cx="598" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="612" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="626" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="640" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="654" cy="712" r="4.2" fill="#c084fc"/><text x="654" y="703" fill="#f3e8ff" font-size="8.5">A2</text>
+    <circle cx="668" cy="712" r="4.2" fill="#e2e8f0"/><text x="668" y="703" fill="#ffffff" font-size="8.5">A3</text>
+    <circle cx="682" cy="712" r="4.2" fill="#f87171"/><text x="682" y="703" fill="#fecaca" font-size="8.5">A4</text>
+    <circle cx="696" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="710" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="724" cy="712" r="3" fill="#cbd5e1"/>
+    <circle cx="738" cy="712" r="4.2" fill="#ef4444"/><text x="738" y="703" fill="#fca5a5" font-size="8.5">5V</text>
+    <circle cx="752" cy="712" r="3" fill="#cbd5e1"/><text x="752" y="704" fill="#94a3b8" font-size="6.5">RST</text>
+    <circle cx="766" cy="712" r="4.2" fill="#94a3b8"/><text x="766" y="703" fill="#f1f5f9" font-size="8.5">GND</text>
+    <circle cx="780" cy="712" r="3" fill="#cbd5e1"/><text x="780" y="704" fill="#cbd5e1">VIN</text>
+  </g>
+
+  <!-- VS1838B IR Receiver Soldered onto Proto-PCB directly below A2(654), A3(668), A4(682) -->
+  <line x1="654" y1="712" x2="654" y2="758" stroke="#d8b4fe" stroke-width="3.2"/>
+  <line x1="668" y1="712" x2="668" y2="758" stroke="#e2e8f0" stroke-width="3.2"/>
+  <line x1="682" y1="712" x2="682" y2="758" stroke="#fca5a5" stroke-width="3.2"/>
+  <rect x="642" y="758" width="52" height="38" rx="6" fill="#1e293b" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="668" cy="777" r="11" fill="#090d16" stroke="#c084fc" stroke-width="1.5"/>
+  <line x1="659" y1="768" x2="677" y2="786" stroke="#cbd5e1" stroke-width="1.3"/>
+  <line x1="677" y1="768" x2="659" y2="786" stroke="#cbd5e1" stroke-width="1.3"/>
+  <text x="635" y="781" fill="#f8fafc" font-size="9.5" font-weight="800" text-anchor="end">VS1838B IR</text>
+
+  <!-- ======================================================================= -->
+  <!-- 5. COLOR-CODED ELECTRICAL & ELECTRONIC WIRING WITH CROSSING HOPS (⌒)    -->
+  <!-- ======================================================================= -->
+
+  <!-- A. 240V AC NEUTRAL BUS (BLACK #0f172a) -->
+  <!-- Plug N (195,198) -> left x=78 -> down y=806 -> right x=408 -> up to Bay 1 N (408,590) -->
+  <path d="M 195 198 L 195 298 L 78 298 L 78 806 L 408 806 L 408 590" fill="none" stroke="#0f172a" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Bay 1 N (408,590) -> right x=465 -> down y=912 -> right to Bay 3 N (1064) [hops Earth at y=878!] & Bay 4 N (1392) -->
+  <path d="M 408 590 L 465 590 L 465 912 L 1392 912 L 1392 590" fill="none" stroke="#0f172a" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M 1064 912 L 1064 887 A 9 9 0 0 1 1064 869 L 1064 590" fill="none" stroke="#0f172a" stroke-width="4.2" stroke-linejoin="round"/>
+  <circle cx="1064" cy="912" r="5.5" fill="#0f172a"/>
+
+  <!-- B. 240V AC EARTH BUS (GREEN #16a34a) -->
+  <!-- Plug E (260,130) -> up/left x=104 -> down y=782 -> right x=354 -> up to Bay 1 E (354,557) -->
+  <path d="M 260 130 L 260 310 L 104 310 L 104 782 L 354 782 L 354 557" fill="none" stroke="#16a34a" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Bay 1 E (354,557) -> up y=448 -> right x=488 -> down y=878 (hops Black N at y=806? x=488 > 465 so clean!) -> right to Bay 3 E (1010) & Bay 4 E (1338) -->
+  <path d="M 354 557 L 354 448 L 488 448 L 488 878 L 1338 878 L 1338 557" fill="none" stroke="#16a34a" stroke-width="4.2" stroke-linejoin="round"/>
+  <path d="M 1010 878 L 1010 557" fill="none" stroke="#16a34a" stroke-width="4.2"/>
+  <circle cx="1010" cy="878" r="5.5" fill="#16a34a"/>
+
+  <!-- C. 240V AC LIVE FEED (RED #dc2626) -->
+  <!-- Plug L (324,204) -> down y=322 -> left x=130 -> down y=756 -> right x=300 -> up to Bay 1 L (300,590) -->
+  <path d="M 324 204 L 324 322 L 130 322 L 130 756 L 300 756 L 300 590" fill="none" stroke="#dc2626" stroke-width="4.4" stroke-linejoin="round"/>
+  <!-- Bay 1 L (300,590) -> up y=346 -> right along top channel to x=826 -> down to Relay COM1 (792,428) & COM2 (792,510) -->
+  <path d="M 300 590 L 300 346 L 826 346 L 826 510 L 792 510" fill="none" stroke="#dc2626" stroke-width="4.4" stroke-linejoin="round"/>
+  <path d="M 826 428 L 792 428" fill="none" stroke="#dc2626" stroke-width="4.4"/>
+  <circle cx="826" cy="428" r="5.5" fill="#dc2626"/>
+
+  <!-- D. SWITCHED LIVE OUTPUTS FROM RELAY NO1 & NO2 TO SOCKETS 1 & 2 -->
+  <!-- Relay CH1 NO1 (792,452) -> hops over Red COM bus at x=826 -> right to x=956 -> down to Socket 1 L (956,590) -->
+  <path d="M 792 452 L 817 452 A 9 9 0 0 1 835 452 L 956 452 L 956 590" fill="none" stroke="#b45309" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- Relay CH2 NO2 (792,534) -> right to x=868 -> up to y=352 -> right to x=1284 -> down to Socket 2 L (1284,590) -->
+  <path d="M 792 534 L 868 534 L 868 352 L 1284 352 L 1284 590" fill="none" stroke="#9333ea" stroke-width="4.2" stroke-linejoin="round"/>
+
+  <!-- E. LOW-VOLTAGE DC & SIGNAL JUMPERS (NANO <-> RELAY) — 4 Distinct Parallel Lanes -->
+  <!-- D7 (654,636) -> Relay IN1 (567,498) [Blue, lane x=541] -->
+  <path d="M 654 636 L 654 584 L 541 584 L 541 498 L 567 498" fill="none" stroke="#0284c7" stroke-width="3" stroke-linejoin="round"/>
+  <!-- D6 (668,636) -> Relay IN2 (567,516) [Emerald, lane x=535] -->
+  <path d="M 668 636 L 668 575 L 535 575 L 535 516 L 567 516" fill="none" stroke="#059669" stroke-width="3" stroke-linejoin="round"/>
+  <!-- 5V (738,712) -> Relay VCC (567,534) [Red, lane x=529] -->
+  <path d="M 738 712 L 738 824 L 529 824 L 529 534 L 567 534" fill="none" stroke="#ef4444" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- GND (766,712) -> Relay GND (567,480) [Slate/Black, lane x=523] -->
+  <path d="M 766 712 L 766 832 L 523 832 L 523 480 L 567 480" fill="none" stroke="#475569" stroke-width="2.8" stroke-linejoin="round"/>
+
+  <!-- ======================================================================= -->
+  <!-- 6. WIRE COLOR LEGEND & ENGINEERING TITLE BLOCK (BOTTOM)                 -->
+  <!-- ======================================================================= -->
+  <g filter="url(#cardShadow)">
+    <rect x="60" y="942" width="880" height="102" rx="8" fill="#ffffff" stroke="#334155" stroke-width="2"/>
+  </g>
+  <text x="82" y="966" fill="#0f172a" font-size="12.5" font-weight="800" letter-spacing="0.6">WIRING COLOR CODE &amp; PINOUT SCHEDULE</text>
+  <line x1="82" y1="974" x2="918" y2="974" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <!-- Legend Columns -->
+  <line x1="82" y1="994" x2="118" y2="994" stroke="#dc2626" stroke-width="4.5"/>
+  <text x="128" y="998" fill="#1e293b" font-size="11.5" font-weight="700">240V AC Live (L) — Fused Mains &amp; Relay COM</text>
+
+  <line x1="82" y1="1016" x2="118" y2="1016" stroke="#16a34a" stroke-width="4.5"/>
+  <text x="128" y="1020" fill="#1e293b" font-size="11.5" font-weight="700">Protective Earth (E ⏚) — Common Bus</text>
+
+  <line x1="82" y1="1036" x2="118" y2="1036" stroke="#0f172a" stroke-width="4.5"/>
+  <text x="128" y="1040" fill="#1e293b" font-size="11.5" font-weight="700">240V AC Neutral (N) — Common Return Bus</text>
+
+  <line x1="470" y1="994" x2="506" y2="994" stroke="#b45309" stroke-width="4.2"/>
+  <text x="516" y="998" fill="#1e293b" font-size="11.5" font-weight="700">Switched Live 1 (NO1 → Socket 1 L) | Nano D7 → IN1</text>
+
+  <line x1="470" y1="1016" x2="506" y2="1016" stroke="#9333ea" stroke-width="4.2"/>
+  <text x="516" y="1020" fill="#1e293b" font-size="11.5" font-weight="700">Switched Live 2 (NO2 → Socket 2 L) | Nano D6 → IN2</text>
+
+  <line x1="470" y1="1036" x2="506" y2="1036" stroke="#c084fc" stroke-width="3.8"/>
+  <text x="516" y="1040" fill="#1e293b" font-size="11.5" font-weight="700">VS1838B IR on Proto-PCB: OUT→A2, GND→A3, VCC→A4</text>
+
+  <!-- CAD Title Block Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="962" y="942" width="578" height="102" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="2.2"/>
+  </g>
+  <line x1="962" y1="980" x2="1540" y2="980" stroke="#334155" stroke-width="1.4"/>
+  <line x1="962" y1="1012" x2="1540" y2="1012" stroke="#cbd5e1" stroke-width="1.2"/>
+  <line x1="1265" y1="980" x2="1265" y2="1044" stroke="#cbd5e1" stroke-width="1.2"/>
+
+  <text x="980" y="966" fill="#0f172a" font-size="14" font-weight="800">PROJECT: INFRAPLUG SWITCH</text>
+  <text x="1522" y="966" fill="#0284c7" font-size="12" font-weight="800" text-anchor="end">DWG NO: IPS-SCH-01 (REV B)</text>
+
+  <text x="980" y="1000" fill="#334155" font-size="11.5" font-weight="700">MCU: Arduino Nano (ATmega328P) on FR4 PCB</text>
+  <text x="1282" y="1000" fill="#334155" font-size="11.5" font-weight="700">ENCLOSURE: 3" × 12" 4-Gang Box</text>
+
+  <text x="980" y="1032" fill="#334155" font-size="11.5" font-weight="700">RATED SUPPLY: 240V AC 50Hz / 13A BS 1363</text>
+  <text x="1282" y="1032" fill="#15803d" font-size="11.5" font-weight="800">STATUS: VERIFIED DIGITAL CAD</text>
+</svg>
