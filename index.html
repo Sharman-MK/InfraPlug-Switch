@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Infraplug Switch — Smart IR Remote Socket Extension</title>
+  <meta name="description" content="Infraplug Switch: an Arduino Nano infrared remote-controlled 3-way BS 1363 socket extension with an interactive simulation, 360° 3D model, and digital wiring schematics." />
+  <meta name="theme-color" content="#080b11" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Infraplug Switch — Smart IR Remote Socket Extension" />
+  <meta property="og:description" content="Arduino Nano + VS1838B IR + 2-channel relay socket extension with live simulation and 360° 3D model." />
+  <meta property="og:image" content="./Assets/product-hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="./Assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./Assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -1291,6 +1300,26 @@
         width: 12px;
         height: 20px;
       }
+      .schematic-strip {
+        grid-template-columns: 1fr !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 1rem; }
+      .nav-links { display: none; }
+      .hero { padding-top: 1.75rem; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .appliances-row, .four-gang-chassis { grid-template-columns: 1fr 1fr; }
+      .pin-states-box { grid-template-columns: repeat(2, 1fr); }
+      .viewer-shell { height: 520px; }
+      .viewer-hud-top { top: 0.6rem; left: 0.6rem; right: 0.6rem; }
+      .viewer-hud-bottom { bottom: 0.6rem; left: 0.6rem; right: 0.6rem; }
+      .viewer-hud-bottom .hud-card { display: none; }
+      .explode-slider-wrap input[type="range"] { width: 110px; }
+      .materials-grid { grid-template-columns: repeat(2, 1fr); gap: 0.7rem; }
+      .ir-remote { width: 210px; }
+      .code-drawer { width: 100vw; }
     }
   </style>
 </head>
