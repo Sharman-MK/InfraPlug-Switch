@@ -105,7 +105,23 @@ No dependencies or build tools are required—`Three.js` is bundled locally in [
    git clone https://github.com/<your-username>/infraplug-switch.git
    cd infraplug-switch
    ```
-2. Open [`index.html`](./index.html) directly in your browser, **or** enable **GitHub Pages** (`Settings → Pages → Deploy from branch: main / root`) for a live hosted demo.
+2. Open [`index.html`](./index.html) directly in your browser.
+
+### Deploy to GitHub Pages (`github.io`)
+1. Push every file (including the hidden `.nojekyll` file) to the `main` branch:
+   ```bash
+   git init
+   git add .
+   git commit -m "Initial commit: Infraplug Switch"
+   git branch -M main
+   git remote add origin https://github.com/<your-username>/infraplug-switch.git
+   git push -u origin main
+   ```
+2. On GitHub, go to **Settings → Pages → Build and deployment**, set **Source** to `Deploy from a branch`, then pick **Branch:** `main` and **Folder:** `/ (root)`, and click **Save**.
+3. After about 1–2 minutes, the site is live at `https://<your-username>.github.io/infraplug-switch/`.
+
+> [!NOTE]
+> GitHub Pages is **case-sensitive**. Keep the `Assets/` folder name capitalized exactly as it is, because `index.html` references `./Assets/...`.
 
 ### 2. Flash the Arduino Nano Firmware
 1. Open [`CoreFiles/remotesocket.ino`](./CoreFiles/remotesocket.ino) in **Arduino IDE** (or download the optimized firmware directly from the website's **⚡ Live Code Edit** drawer).
@@ -124,9 +140,12 @@ No dependencies or build tools are required—`Three.js` is bundled locally in [
 │   ├── digital-nano-relay.svg         # Close-up Nano + Proto-PCB + HL-52S sub-circuit
 │   ├── nano-pinout.jpg                # Arduino Nano 30-pin reference layout
 │   ├── mat-*.jpg                      # Individual BOM hardware component photos
+│   ├── favicon.svg                    # Site icon
 │   └── three.min.js                   # Bundled offline-ready Three.js WebGL engine
 ├── CoreFiles/
 │   └── remotesocket.ino               # Arduino Nano infrared relay control sketch
+├── .nojekyll                          # Serves files as-is on GitHub Pages (skips Jekyll)
+├── .gitignore
 ├── index.html                         # Interactive simulator, 360° 3D viewer & live code studio
 └── README.md                          # Project documentation
 ```
